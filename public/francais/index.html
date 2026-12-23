@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La maison des mots</title>
+<meta name="description" content="Une maison à explorer pour écouter, trouver et dire ses premiers mots en français, vers 3 ans.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4fb4e6">
+<link rel="icon" href="img/house.svg" type="image/svg+xml">
+<link rel="preload" href="police/andika-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main id="accueil">
+  <section class="ciel">
+    <svg class="fond" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="1010" cy="130" r="120" fill="#ffe27a" opacity=".45"/><circle cx="1010" cy="130" r="78" fill="#ffd23f"/>
+      <g fill="#fff"><path d="M90 190a42 42 0 0 1 78-22 54 54 0 0 1 98 18 36 36 0 0 1 4 72H96a34 34 0 0 1-6-68z"/><path opacity=".85" d="M800 270a30 30 0 0 1 56-16 40 40 0 0 1 72 14 26 26 0 0 1 2 52H806a25 25 0 0 1-6-50z"/></g>
+      <path fill="#a8dc8c" d="M0 560C220 430 420 520 640 480s380-90 560 20v300H0z"/>
+      <path fill="#7cc566" d="M0 660c260-90 520-40 760-60s320-50 440-10v210H0z"/>
+    </svg>
+    <h1>La maison des mots de Ghita</h1>
+    <button id="bonjour" class="oreille" type="button"><img src="img/speaker-high-volume.svg" alt="">Écoute !</button>
+    <div class="maison" id="maison"></div>
+    <div class="dehors" id="dehors"></div>
+  </section>
+  <section class="grand">
+    <h2>Pour le grand qui l’accompagne</h2>
+    <ol>
+      <li><b>Écouter.</b> Ghita touche une image, la voix dit le mot. Redites-le avec elle.</li>
+      <li><b>Trouver.</b> La voix demande « Où est la pomme ? ». Si elle se trompe, elle entend le nom de l’image touchée, puis elle réessaie. Elle ne perd jamais.</li>
+      <li><b>Parler.</b> Elle dit le mot à voix haute, puis touche l’image pour l’entendre. Le site n’enregistre pas sa voix.</li>
+    </ol>
+    <p>Cinq à dix minutes et une seule pièce suffisent. Ensuite, cherchez les mêmes choses chez vous : « Où est ton manteau ? »</p>
+    <p id="voix"></p>
+    <button id="essai" type="button">Tester la voix</button>
+    <p class="pied"><a href="../">Le petit jardin de Ghita</a> · Images : Fluent Emoji, Microsoft (licence MIT)</p>
+  </section>
+</main>
+<main id="piece" hidden>
+  <header>
+    <button id="retour" type="button" aria-label="Retour à la maison"><img src="img/house.svg" alt=""></button>
+    <h1 id="titre" tabindex="-1"></h1>
+    <span id="etoile"></span>
+  </header>
+  <div id="scene"></div>
+  <p id="dit" role="status"></p>
+  <nav id="modes" aria-label="Activités"></nav>
+</main>
+<script src="mots.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

@@ -9,3 +9,11 @@ Consignes vocales via la synthèse vocale du navigateur (français si disponible
 Aucun compte, publicité ou service de mesure d’audience. Les polices Google sont facultatives et possèdent des polices de secours. Les emojis varient selon l’appareil. La synthèse vocale et les notes peuvent être indisponibles selon le navigateur.
 
 Déploiement GitHub Pages de `public/` avec le workflow fourni. Les sites de Douaa restent indépendants.
+
+## La maison des mots (`public/francais/`)
+
+Site pour apprendre ses premiers mots de français : https://bamraoui01.github.io/ghita-petit-jardin/francais/
+
+47 mots et 8 petites phrases en 7 pièces (écouter, trouver, parler), un jeu de mouvement et 3 comptines traditionnelles. Les étoiles restent dans le navigateur. Pour ajouter un mot, modifier `mots.js` et déposer l’image SVG dans `img/`.
+
+Images : Fluent Emoji, Microsoft (MIT). Polices : Andika et Grandstander (SIL Open Font License).
