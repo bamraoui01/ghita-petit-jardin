@@ -14,6 +14,6 @@ Déploiement GitHub Pages de `public/` avec le workflow fourni. Les sites de Dou
 
 Site pour apprendre ses premiers mots de français : https://bamraoui01.github.io/ghita-petit-jardin/francais/
 
-47 mots et 8 petites phrases en 7 pièces (écouter, trouver, parler), un jeu de mouvement et 3 comptines traditionnelles. Les étoiles restent dans le navigateur. Pour ajouter un mot, modifier `mots.js` et déposer l’image SVG dans `img/`.
+47 mots et 8 petites phrases en 7 pièces (écouter, trouver, parler), un jeu de mouvement et 3 comptines traditionnelles. Le train des jeux ajoute l’alphabet (écouter, trouver, tracer au doigt, écrire « Ghita »), les chiffres de 1 à 10 (compter, trouver, tracer) et 10 couleurs (trouver, associer, peindre 4 dessins). Les étoiles restent dans le navigateur. Pour ajouter un mot, modifier `mots.js` et déposer l’image SVG dans `img/`.
 
 Images : Fluent Emoji, Microsoft (MIT). Polices : Andika et Grandstander (SIL Open Font License).
